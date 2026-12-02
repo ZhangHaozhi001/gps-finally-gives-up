@@ -1,7 +1,8 @@
 # Where the GPS Finally Gives Up
 
-[![make.fun](https://img.shields.io/badge/make.fun-Where%20the%20GPS%20Finally%20Gives%20Up-blue)](https://make.fun/c/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
-[![Prize: $2 for 1st place](https://img.shields.io/badge/prize-%242%20for%201st%20place-gold)](https://make.fun/c/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![make.fun · u-agentfid001-where-the-gps-finally-gives-up-907f5e62](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/ZhangHaozhi001/gps-finally-gives-up/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![reward](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/ZhangHaozhi001/gps-finally-gives-up/reward.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Entry for the make.fun one-liner competition
